@@ -43,8 +43,6 @@ class MadehaShah:
         self.linkedin    = "linkedin.com/in/madeha-s-4292852ab"
         self.leetcode    = "leetcode.com/u/IuEHIo392z"
 
-    def fun_fact(self):
-        return "I turn raw data into real insights 📊"
 ```
 
 </td>
@@ -74,84 +72,7 @@ class MadehaShah:
 
 ---
 
-## 🚀 Featured Projects (Solo)
 
-### 👁️ Computer Vision [ Object Detection ]
-> Object detection project built with **YOLOv5**, using COCO class labels to identify objects in images/video.
-
-💻 **Source Code:** [COMPUTER-VISION](https://github.com/madiha-creator/COMPUTER-VISION)
-
----
-
-### 🧪 Machine Learning Pipeline
-> An end-to-end ML workflow notebook covering data preparation, model building, and evaluation.
-
-💻 **Source Code:** [machine-learning-pipeline](https://github.com/madiha-creator/machine-learning-pipeline)
-
----
-
-### 🧠 Deep Trained Model
-> A deep learning notebook focused on training and evaluating a neural network model.
-
-💻 **Source Code:** [deep-trained-model](https://github.com/madiha-creator/deep-trained-model)
-
----
-
-### 🛰️ Multi-Model Consensus
-> Team hackathon project (AI Infra Summit) — an edge telemetry system that acts as a sensor disagreement arbitrator, comparing outputs from parallel AI modules to detect data divergence anomalies before a runtime trigger fires.
-
-💻 **Source Code:** [MULTI-MODEL-CONSENCUS](https://github.com/madiha-creator/MULTI-MODEL-CONSENCUS)
-
----
-
-### 🛡️ Aura Field Safety Co-Pilot
-> Team hackathon project — an AI-powered field safety co-pilot with a supervisor web dashboard, real-time safety threshold monitoring, session resume, and audit logging.
-
-💻 **Source Code:** [AURA-FIELD-SAFETY-CO-PILOT](https://github.com/madiha-creator/AURA-FIELD-SAFETY-CO-PILOT)
-
----
-
-### 🛰️ OrbitIQ
-> AI-powered satellite analysis in 60 seconds — built for the AI Infra Summit Hackathon 2026.
-
-💻 **Source Code:** [OrbitIQ](https://github.com/madiha-creator/OrbitIQ)
-
----
-
-### 🔍 Threat Lens
-> A project exploring threat/security analysis concepts.
-
-💻 **Source Code:** [THREAT-LENS](https://github.com/madiha-creator/THREAT-LENS)
-
----
-
-### 🎮 Breakout Game
-> A classic Breakout arcade game implementation.
-
-💻 **Source Code:** [BREAOUT-GAME-CIP](https://github.com/madiha-creator/BREAOUT-GAME-CIP)
-
----
-
-### 💬 Chatbot
-> A conversational chatbot project.
-
-💻 **Source Code:** [chatbot-](https://github.com/madiha-creator/chatbot-)
-
----
-
-### 📊 Raw Data
-> A Python-based project for working with and processing raw datasets.
-
-💻 **Source Code:** [raw_data](https://github.com/madiha-creator/raw_data)
-
----
-
-### 🌐 Portfolio Site
-> A personal portfolio website built with HTML/CSS.
-
-💻 **Source Code:** [portfolio.io](https://github.com/madiha-creator/portfolio.io)
-
----
 
 ## 🤝 Collaborations & Team Projects
 
