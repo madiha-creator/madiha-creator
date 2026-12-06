@@ -88,6 +88,7 @@ Projects where I've contributed as a collaborator alongside other developers:
 | 📚 [EduGlow](https://github.com/Muhammadsaqibsharif/EduGlow) | Muhammadsaqibsharif | Team collaboration project |
 | 🤖 [Internet-of-agents-hackathon](https://github.com/Muhammadsaqibsharif/Internet-of-agents-hackathon) | Muhammadsaqibsharif | Hackathon project |
 | 🌐 [IOT_Hackathon](https://github.com/martian7777/IOT_Hackathon) | martian7777 | Hackathon project |
+| 🌧️ [Seattle-Scope](https://github.com/madiha-creator/Seattle-Scope) | Team Seattle-Scope (NASA Space Apps Challenge — Global Nominee) | Web app analyzing rainfall and soil moisture trends since 1981 across 39 cities using NASA POWER data ([Live Demo](https://seattle-scope.vercel.app)) |
 
 ---
 
