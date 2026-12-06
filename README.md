@@ -89,6 +89,9 @@ Projects where I've contributed as a collaborator alongside other developers:
 | 🤖 [Internet-of-agents-hackathon](https://github.com/Muhammadsaqibsharif/Internet-of-agents-hackathon) | Muhammadsaqibsharif | Hackathon project |
 | 🌐 [IOT_Hackathon](https://github.com/martian7777/IOT_Hackathon) | martian7777 | Hackathon project |
 | 🌧️ [Seattle-Scope](https://github.com/madiha-creator/Seattle-Scope) | Team Seattle-Scope (NASA Space Apps Challenge —> Global Nominee) | Web app analyzing rainfall and soil moisture trends since 1981 across 39 cities using NASA POWER data ([Live Demo](https://seattle-scope.vercel.app)) |
+| 🛰️ [OrbitIQ](https://github.com/madiha-creator/OrbitIQ) | Solo | OrbitIQ: AI-powered satellite analysis in 60 seconds, Flood detection |
+| 🧾 [BILL-BUDDY](https://github.com/madiha-creator/BILL-BUDDY) | Solo | Private, live hostel expense splitter in PKR with minimal-transfer settlement, WhatsApp/CSV export, and Upstash Redis sync ([Live Demo](https://bill-buddy-virid.vercel.app)) |
+| 🔒 [Period-Secret-Info-Tracker](https://github.com/madiha-creator/Period-Secret-Info-Tracker) | Solo | Anonymous, PIN-encrypted period & health tracker disguised as a Notes app with decoy diary mode, offline cycle predictions, symptom checker, and AI/doctor guidance ([Live Demo](https://period-secret-info-tracker.vercel.app)) |
 
 ---
 
