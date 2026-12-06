@@ -82,7 +82,7 @@ Projects where I've contributed as a collaborator alongside other developers:
 |---|---|---|
 | 🛰️ [Multi-Model Consensus](https://github.com/madiha-creator/MULTI-MODEL-CONSENCUS) | Team (AI Infra Summit Hackathon) | Sensor disagreement arbitrator comparing outputs from parallel AI modules |
 | 🛡️ [Aura Field Safety Co-Pilot](https://github.com/madiha-creator/AURA-FIELD-SAFETY-CO-PILOT) | Team Hackathon Project | AI field safety co-pilot with supervisor dashboard & safety monitoring |
-| 🧑‍🏫 [Python_Volunteer_Course](https://github.com/jaweria01/Python_Volunteer_Course) | jaweria01 | Volunteer-run Python course — I served as a **Volunteer Instructor/TA** |
+| 🧑‍🏫 [Python_Volunteer_Course](https://github.com/jaweria01/Python_Volunteer_Course) | jaweria01 | Volunteer-run Python course —> I served as a **Volunteer Instructor/TA** |
 | ⚡ [VoltSheild](https://github.com/farheenimam/VoltSheild) | farheenimam | Team collaboration project |
 | 🎯 [flaky-failure-coach](https://github.com/SamarAlHadhrami/flaky-failure-coach) | SamarAlHadhrami | Team collaboration project |
 | 📚 [EduGlow](https://github.com/Muhammadsaqibsharif/EduGlow) | Muhammadsaqibsharif | Team collaboration project |
